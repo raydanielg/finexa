@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-cream text-ink antialiased;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-200;
+  }
+  .btn-lime {
+    @apply btn bg-lime-brand text-forest-900 hover:brightness-105 hover:shadow-float;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-forest-800;
+  }
+  .btn-outline-light {
+    @apply btn border border-white/30 text-white hover:bg-white/10;
+  }
+  .btn-white {
+    @apply btn bg-white text-forest-900 hover:shadow-float;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-forest-600;
+  }
+  .section-title {
+    @apply text-3xl font-semibold tracking-tight text-ink sm:text-4xl;
+  }
+  .section-sub {
+    @apply mx-auto mt-4 max-w-xl text-sm leading-relaxed text-mist sm:text-base;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+  .green-panel {
+    @apply relative overflow-hidden rounded-3xl bg-green-sheen text-white;
+  }
+  .green-panel::before {
+    content: "";
+    @apply pointer-events-none absolute inset-0 bg-hero-grid;
+    background-size: 56px 56px;
+  }
+}
+
+::selection {
+  background: #8fe649;
+  color: #07271b;
+}
